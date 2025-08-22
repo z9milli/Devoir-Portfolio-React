@@ -1,0 +1,32 @@
+img {
+  width: 100%;
+}
+.portfolio h2 {
+  font-weight: bold;
+  margin-top: 30px;
+}
+.portfolio p {
+  text-align: center;
+  font-size: 0.5em;
+}
+.col-md-4 button {
+  color: white;
+  background-color: #0d6efd;
+  border-color: #0d6efd;
+  border-radius: 5px;
+  padding: 2px 5px;
+  font-size: small;
+}
+.trait {
+  border: none;
+  background-color: #0d6efd;
+  color: #0d6efd;
+  height: 3px;
+  margin: 20px auto;
+  width: 30%;
+}
+.row h3 {
+  font-weight: bold;
+  font-size: 1.7em;
+  padding-top: 10px;
+}

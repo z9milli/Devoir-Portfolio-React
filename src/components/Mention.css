@@ -1,0 +1,14 @@
+.accordion-body img {
+  width: 20px;
+}
+.accordion-body {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.mention h3 {
+  font-size: 2em;
+}
+strong {
+  font-size: 2em;
+}

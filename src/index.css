@@ -1,13 +1,86 @@
-body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+@import url("https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap");
+
+div {
+  max-width: 1200px;
+}
+* {
+  font-family: "Nunito Sans", sans-serif;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.5em;
+  background-color: #212121;
+  color: white;
+  padding-left: 10px;
+  padding-right: 10px;
+  text-transform: uppercase;
+}
+header a {
+  color: white;
+  text-decoration: none;
+  padding: 5px;
+}
+header a:hover {
+  text-decoration: underline;
+  font-weight: bold;
+}
+
+footer {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  font-size: 0.5em;
+  background-color: #212121;
+  color: white;
+  padding: 20px 50px;
+  margin-top: 20px;
+}
+footer a {
+  color: white;
+  text-decoration: none;
+}
+footer h3 {
+  font-size: 1.5em;
+}
+footer {
+  font-size: 0.5em;
+}
+#images {
+  display: flex;
+  width: 50%;
+  gap: 3px;
+  margin: 10px 0;
+}
+#perso {
+  display: flex;
+  flex-direction: column;
+}
+#utile {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+#utile p {
+  margin: 0;
+  padding: 0;
+  gap: 0;
+}
+#realisation {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+#realisation p {
+  margin: 0;
+  padding: 0;
+  gap: 0;
+}
+
+.card:hover {
+  background-color: #efefef;
+  box-shadow: 0 45px 15px rgba(0, 0, 0, 0.2);
+  transform: translate(-5px);
 }

@@ -1,0 +1,38 @@
+#banniere {
+  width: 100%;
+}
+h3 {
+  font-size: 1.2em;
+}
+.row p {
+  font-size: 0.7em;
+  padding-left: 5px;
+  padding-right: 5px;
+}
+.services h2 {
+  font-weight: bold;
+}
+.services p {
+  text-align: center;
+  font-size: 0.7em;
+}
+.trait {
+  border: none;
+  background-color: #0d6efd;
+  color: #0d6efd;
+  height: 3px;
+  margin: 20px auto;
+  width: 30%;
+}
+#brush {
+  width: 30px;
+  margin: 20px;
+}
+#slash {
+  width: 30px;
+  margin: 20px;
+}
+#search {
+  width: 30px;
+  margin: 20px;
+}
